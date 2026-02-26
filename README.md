@@ -1,0 +1,2 @@
+# gamenazwa
+game 
